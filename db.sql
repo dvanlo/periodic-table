@@ -21,7 +21,7 @@ DROP DATABASE IF EXISTS periodic_table;
 -- Name: periodic_table; Type: DATABASE; Schema: -; Owner: postgres
 --
 
-CREATE DATABASE periodic_table WITH TEMPLATE = template0 ENCODING = 'UTF8' LC_COLLATE = 'C.UTF-8' LC_CTYPE = 'C.UTF-8';
+CREATE DATABASE periodic_table WITH TEMPLATE = template0 ENCODING = 'UTF8' LC_COLLATE = 'C' LC_CTYPE = 'C';
 
 
 ALTER DATABASE periodic_table OWNER TO postgres;
@@ -44,7 +44,7 @@ SET default_tablespace = '';
 SET default_table_access_method = heap;
 
 --
--- Name: elements; Type: TABLE; Schema: public; Owner: freecodecamp
+-- Name: elements; Type: TABLE; Schema: public; Owner: dvanlo
 --
 
 CREATE TABLE public.elements (
@@ -54,10 +54,10 @@ CREATE TABLE public.elements (
 );
 
 
-ALTER TABLE public.elements OWNER TO freecodecamp;
+ALTER TABLE public.elements OWNER TO dvanlo;
 
 --
--- Name: properties; Type: TABLE; Schema: public; Owner: freecodecamp
+-- Name: properties; Type: TABLE; Schema: public; Owner: dvanlo
 --
 
 CREATE TABLE public.properties (
@@ -69,10 +69,10 @@ CREATE TABLE public.properties (
 );
 
 
-ALTER TABLE public.properties OWNER TO freecodecamp;
+ALTER TABLE public.properties OWNER TO dvanlo;
 
 --
--- Data for Name: elements; Type: TABLE DATA; Schema: public; Owner: freecodecamp
+-- Data for Name: elements; Type: TABLE DATA; Schema: public; Owner: dvanlo
 --
 
 INSERT INTO public.elements VALUES (1, 'H', 'Hydrogen');
@@ -87,7 +87,7 @@ INSERT INTO public.elements VALUES (1000, 'mT', 'moTanium');
 
 
 --
--- Data for Name: properties; Type: TABLE DATA; Schema: public; Owner: freecodecamp
+-- Data for Name: properties; Type: TABLE DATA; Schema: public; Owner: dvanlo
 --
 
 INSERT INTO public.properties VALUES (1, 'nonmetal', 1.008000, -259.1, -252.9);
@@ -102,7 +102,7 @@ INSERT INTO public.properties VALUES (1000, 'metalloid', 1, 10, 100);
 
 
 --
--- Name: elements elements_atomic_number_key; Type: CONSTRAINT; Schema: public; Owner: freecodecamp
+-- Name: elements elements_atomic_number_key; Type: CONSTRAINT; Schema: public; Owner: dvanlo
 --
 
 ALTER TABLE ONLY public.elements
@@ -110,7 +110,7 @@ ALTER TABLE ONLY public.elements
 
 
 --
--- Name: elements elements_pkey; Type: CONSTRAINT; Schema: public; Owner: freecodecamp
+-- Name: elements elements_pkey; Type: CONSTRAINT; Schema: public; Owner: dvanlo
 --
 
 ALTER TABLE ONLY public.elements
@@ -118,7 +118,7 @@ ALTER TABLE ONLY public.elements
 
 
 --
--- Name: properties properties_atomic_number_key; Type: CONSTRAINT; Schema: public; Owner: freecodecamp
+-- Name: properties properties_atomic_number_key; Type: CONSTRAINT; Schema: public; Owner: dvanlo
 --
 
 ALTER TABLE ONLY public.properties
@@ -126,7 +126,7 @@ ALTER TABLE ONLY public.properties
 
 
 --
--- Name: properties properties_pkey; Type: CONSTRAINT; Schema: public; Owner: freecodecamp
+-- Name: properties properties_pkey; Type: CONSTRAINT; Schema: public; Owner: dvanlo
 --
 
 ALTER TABLE ONLY public.properties
